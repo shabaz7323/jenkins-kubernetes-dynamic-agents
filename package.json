@@ -1,0 +1,15 @@
+{
+  "name": "jenkins-kubernetes-dynamic-agents",
+  "version": "1.0.0",
+  "description": "This project demonstrates Jenkins running with **dynamic Kubernetes agents**. Each Jenkins build spins up a Kubernetes Pod as an agent and destroys it after execution.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "jenkins-k8s-agent-demo",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Running tests\"",
+    "build": "echo \"Building app\""
+  }
+}
